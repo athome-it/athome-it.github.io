@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Digitale Vorsorge on athome-it</title>
+    <link>/tags/digitale-vorsorge/</link>
+    <description>Recent content in Digitale Vorsorge on athome-it</description>
+    <generator>Hugo</generator>
+    <language>de</language>
+    <lastBuildDate>Tue, 01 Dec 2026 09:25:30 +0100</lastBuildDate>
+    <atom:link href="/tags/digitale-vorsorge/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wenn das Smartphone ausfällt: Wie abhängig sind wir von unserem digitalen Schlüssel?</title>
+      <link>/blog/2026-12-01-smartphone-ausfall/</link>
+      <pubDate>Tue, 01 Dec 2026 09:25:30 +0100</pubDate>
+      <guid>/blog/2026-12-01-smartphone-ausfall/</guid>
+      <description>Was passiert, wenn das Smartphone verloren geht, gestohlen wird oder kaputtgeht? Warum digitale Vorsorge wichtig ist und wie wir unsere Zugänge und Daten besser absichern können.</description>
+    </item>
+  </channel>
+</rss>

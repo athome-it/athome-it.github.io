@@ -2,49 +2,79 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/blog/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
     <loc>/categories/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
-    <loc>/tags/social-media-wochenr%C3%BCckblick/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <loc>/tags/datenschutz/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
-    <loc>/weekly/2026-11-22-kw47-weekly-posts/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <loc>/categories/datenschutz/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
-    <loc>/categories/social-media-posts/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <loc>/tags/datensicherung/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/tags/digitale-selbstbestimmung/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/tags/digitale-vorsorge/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/series/digitale-vorsorge/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/series/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/categories/sicherheit/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/tags/smartphone/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
     <loc>/tags/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/blog/2026-12-01-smartphone-ausfall/</loc>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
     <loc>/</loc>
-    <lastmod>2026-11-22T07:34:57+00:00</lastmod>
+    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
+  </url><url>
+    <loc>/tags/social-media-wochenr%C3%BCckblick/</loc>
+    <lastmod>2026-11-29T07:47:54+00:00</lastmod>
+  </url><url>
+    <loc>/weekly/2026-11-29-kw48-weekly-posts/</loc>
+    <lastmod>2026-11-29T07:47:54+00:00</lastmod>
+  </url><url>
+    <loc>/categories/social-media-posts/</loc>
+    <lastmod>2026-11-29T07:47:54+00:00</lastmod>
   </url><url>
     <loc>/weekly/</loc>
+    <lastmod>2026-11-29T07:47:54+00:00</lastmod>
+  </url><url>
+    <loc>/weekly/2026-11-29-kw48-weekly-shared-mastodon-posts/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/weekly/2026-11-22-kw47-weekly-posts/</loc>
     <lastmod>2026-11-22T07:34:57+00:00</lastmod>
   </url><url>
     <loc>/weekly/2026-11-22-kw47-weekly-shared-mastodon-posts/</loc>
     <lastmod>2026-11-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>/weekly/2026-11-15-kw46-weekly-shared-mastodon-posts/</loc>
     <lastmod>2026-11-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/blog/</loc>
-    <lastmod>2026-11-09T10:20:29+01:00</lastmod>
-  </url><url>
     <loc>/tags/cloud/</loc>
-    <lastmod>2026-11-09T10:20:29+01:00</lastmod>
-  </url><url>
-    <loc>/tags/datenschutz/</loc>
-    <lastmod>2026-11-09T10:20:29+01:00</lastmod>
-  </url><url>
-    <loc>/categories/datenschutz/</loc>
     <lastmod>2026-11-09T10:20:29+01:00</lastmod>
   </url><url>
     <loc>/tags/digitale-souver%C3%A4nit%C3%A4t/</loc>
@@ -63,9 +93,6 @@
     <lastmod>2026-11-09T10:20:29+01:00</lastmod>
   </url><url>
     <loc>/tags/open-source/</loc>
-    <lastmod>2026-11-09T10:20:29+01:00</lastmod>
-  </url><url>
-    <loc>/series/</loc>
     <lastmod>2026-11-09T10:20:29+01:00</lastmod>
   </url><url>
     <loc>/weekly/2026-11-08-kw45-weekly-posts/</loc>
@@ -111,9 +138,6 @@
     <lastmod>2026-10-27T09:25:29+01:00</lastmod>
   </url><url>
     <loc>/tags/privatsph%C3%A4re/</loc>
-    <lastmod>2026-10-27T09:25:29+01:00</lastmod>
-  </url><url>
-    <loc>/categories/sicherheit/</loc>
     <lastmod>2026-10-27T09:25:29+01:00</lastmod>
   </url><url>
     <loc>/tags/smart-glasses/</loc>
@@ -391,9 +415,6 @@
   </url><url>
     <loc>/weekly/2026-04-12-kw15-weekly-shared-mastodon-posts/</loc>
     <lastmod>2026-04-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/tags/digitale-selbstbestimmung/</loc>
-    <lastmod>2026-04-08T09:23:09+02:00</lastmod>
   </url><url>
     <loc>/blog/2026-04-08-messenger-und-private-kommunikation/</loc>
     <lastmod>2026-04-08T09:23:09+02:00</lastmod>
@@ -679,9 +700,6 @@
   </url><url>
     <loc>/tags/socialmedia/</loc>
     <lastmod>2025-08-18T11:23:58+02:00</lastmod>
-  </url><url>
-    <loc>/tags/smartphone/</loc>
-    <lastmod>2025-08-14T08:43:31+02:00</lastmod>
   </url><url>
     <loc>/blog/2025-08-14-smartphone-tracking-im-alltag/</loc>
     <lastmod>2025-08-14T08:43:31+02:00</lastmod>
