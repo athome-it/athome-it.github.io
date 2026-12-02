@@ -2,10 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/blog/</loc>
-    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
-  </url><url>
     <loc>/categories/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/tags/elektronische-patientenakte/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/tags/epa/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/news/2026-12-02-epa-erstaunen-ueber-eintraege/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/tags/news/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/categories/news/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/news/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/</loc>
+    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
+  </url><url>
+    <loc>/blog/</loc>
     <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
     <loc>/tags/datenschutz/</loc>
@@ -35,13 +59,7 @@
     <loc>/tags/smartphone/</loc>
     <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
-  </url><url>
     <loc>/blog/2026-12-01-smartphone-ausfall/</loc>
-    <lastmod>2026-12-01T09:25:30+01:00</lastmod>
-  </url><url>
-    <loc>/</loc>
     <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
     <loc>/tags/social-media-wochenr%C3%BCckblick/</loc>
@@ -105,15 +123,6 @@
     <lastmod>2026-11-05T07:57:35+01:00</lastmod>
   </url><url>
     <loc>/news/2026-11-05-d-you-erklaert/</loc>
-    <lastmod>2026-11-05T07:57:35+01:00</lastmod>
-  </url><url>
-    <loc>/tags/news/</loc>
-    <lastmod>2026-11-05T07:57:35+01:00</lastmod>
-  </url><url>
-    <loc>/categories/news/</loc>
-    <lastmod>2026-11-05T07:57:35+01:00</lastmod>
-  </url><url>
-    <loc>/news/</loc>
     <lastmod>2026-11-05T07:57:35+01:00</lastmod>
   </url><url>
     <loc>/tags/bluesky/</loc>
@@ -331,12 +340,6 @@
   </url><url>
     <loc>/blog/2026-05-18-wearables-und-smart-devices/</loc>
     <lastmod>2026-05-18T10:04:12+02:00</lastmod>
-  </url><url>
-    <loc>/tags/elektronische-patientenakte/</loc>
-    <lastmod>2026-05-17T09:23:47+02:00</lastmod>
-  </url><url>
-    <loc>/tags/epa/</loc>
-    <lastmod>2026-05-17T09:23:47+02:00</lastmod>
   </url><url>
     <loc>/news/2026-05-17-zugriffsrechte-auf-epa/</loc>
     <lastmod>2026-05-17T09:23:47+02:00</lastmod>

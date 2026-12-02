@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>EPA on athome-it</title>
+    <title>EPa on athome-it</title>
     <link>/tags/epa/</link>
-    <description>Recent content in EPA on athome-it</description>
+    <description>Recent content in EPa on athome-it</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Sun, 17 May 2026 09:23:47 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:29:06 +0100</lastBuildDate>
     <atom:link href="/tags/epa/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ePA: Patienten staunen über manche Einträge</title>
+      <link>/news/2026-12-02-epa-erstaunen-ueber-eintraege/</link>
+      <pubDate>Wed, 02 Dec 2026 09:29:06 +0100</pubDate>
+      <guid>/news/2026-12-02-epa-erstaunen-ueber-eintraege/</guid>
+      <description>Falsche Diagnosen und nie erbrachte Behandlungen tauchen in Patientenakten auf. Verbraucherschützer warnen vor Folgen bei Versicherungen und Kassen-Analysen.</description>
+    </item>
     <item>
       <title>Geplante Zugriffsrechte der Krankenkassen auf die ePA bringen Ärzte in Wallung</title>
       <link>/news/2026-05-17-zugriffsrechte-auf-epa/</link>
