@@ -6,8 +6,22 @@
     <description>Recent content in Categories on athome-it</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:29:06 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:57:09 +0000</lastBuildDate>
     <atom:link href="/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Social-Media-Posts</title>
+      <link>/categories/social-media-posts/</link>
+      <pubDate>Sun, 06 Dec 2026 07:57:09 +0000</pubDate>
+      <guid>/categories/social-media-posts/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Geteilte Beiträge Und Empfehlungen</title>
+      <link>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</guid>
+      <description></description>
+    </item>
     <item>
       <title>News</title>
       <link>/categories/news/</link>
@@ -27,20 +41,6 @@
       <link>/categories/sicherheit/</link>
       <pubDate>Tue, 01 Dec 2026 09:25:30 +0100</pubDate>
       <guid>/categories/sicherheit/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Social-Media-Posts</title>
-      <link>/categories/social-media-posts/</link>
-      <pubDate>Sun, 29 Nov 2026 07:47:54 +0000</pubDate>
-      <guid>/categories/social-media-posts/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Geteilte Beiträge Und Empfehlungen</title>
-      <link>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</link>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</guid>
       <description></description>
     </item>
     <item>
