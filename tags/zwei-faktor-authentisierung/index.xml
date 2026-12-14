@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zwei-Faktor-Authentisierung on athome-it</title>
+    <link>/tags/zwei-faktor-authentisierung/</link>
+    <description>Recent content in Zwei-Faktor-Authentisierung on athome-it</description>
+    <generator>Hugo</generator>
+    <language>de</language>
+    <lastBuildDate>Mon, 14 Dec 2026 09:16:50 +0100</lastBuildDate>
+    <atom:link href="/tags/zwei-faktor-authentisierung/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Smartphone verloren oder defekt: So sicherst du deine digitalen Zugänge</title>
+      <link>/guides/2026-12-14-sartphone-verloren-oder-defekt/</link>
+      <pubDate>Mon, 14 Dec 2026 09:16:50 +0100</pubDate>
+      <guid>/guides/2026-12-14-sartphone-verloren-oder-defekt/</guid>
+      <description>Schritt für Schritt durch den Ernstfall: Smartphone orten und sperren, SIM-Karte schützen, wichtige Konten absichern und digitale Zugänge wiederherstellen.</description>
+    </item>
+  </channel>
+</rss>
