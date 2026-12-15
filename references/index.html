@@ -6,7 +6,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>References</title>
+	<title>Wissen &amp; Quellen</title>
 
     
 
@@ -63,6 +63,10 @@
         
         <li><a href="../guides/">Guides</a></li>
         
+        <li><a href="../series/">Serien</a></li>
+        
+        <li><a href="../references/">Wissen &amp; Quellen</a></li>
+        
         <li><a href="../weekly/">Weekly</a></li>
         
         <li><a href="../impressum/">Impressum</a></li>
@@ -76,22 +80,199 @@
     
     <main class="main-content">
         
-<section>
-    <h1>References</h1>
-    <ul>
+<section class="references-container">
+
+    <header class="references-header">
+        <h1>Wissen &amp; Quellen</h1>
+
         
-        <li>
-            <a href="../references/smart-glasses/">Weiterführende Informationen zu Smart Glasses</a>
-        </li>
+        <div class="references-intro">
+            <hr>
+<p>Hier findest du thematisch zusammengestellte Sammlungen mit weiterführenden Artikeln, Fachinformationen, Studien und ausgewählten Quellen.</p>
+<p>Die Referenzseiten ergänzen die Beiträge und Guides auf athome-it. Sie bieten zusätzliche Hintergrundinformationen und helfen dabei, einzelne Themen weiter zu vertiefen.</p>
+<p>Die Sammlungen werden fortlaufend erweitert und bei Bedarf aktualisiert.</p>
+
+        </div>
         
-    </ul>
+    </header>
+
+    <div class="references-grid">
+
+        
+        <article class="reference-card">
+
+            
+            <a href="../references/digitale-vorsorge/">
+                <img
+                    class="reference-image"
+                    src="../blog/images/digitale-vorsorge-banner.png"
+                    alt="Digitale Vorsorge und digitaler Nachlass – References"
+                    loading="lazy"
+                >
+            </a>
+            
+
+            <div class="reference-content">
+
+                <h2>
+                    <a href="../references/digitale-vorsorge/">
+                        Digitale Vorsorge und digitaler Nachlass – References
+                    </a>
+                </h2>
+
+                
+                <p class="reference-description">
+                    Artikel, Fachinformationen, rechtliche Grundlagen und Quellen rund um digitale Vorsorge, persönliche Notfallplanung und den digitalen Nachlass.
+                </p>
+                
+
+                <a class="reference-link" href="../references/digitale-vorsorge/">
+                    Sammlung öffnen →
+                </a>
+
+            </div>
+
+        </article>
+        
+        <article class="reference-card">
+
+            
+            <a href="../references/smart-glasses/">
+                <img
+                    class="reference-image"
+                    src="../blog/images//smarglassesref.png"
+                    alt="Weiterführende Informationen zu Smart Glasses – References"
+                    loading="lazy"
+                >
+            </a>
+            
+
+            <div class="reference-content">
+
+                <h2>
+                    <a href="../references/smart-glasses/">
+                        Weiterführende Informationen zu Smart Glasses – References
+                    </a>
+                </h2>
+
+                
+                <p class="reference-description">
+                    Nachrichten, Fachartikel, Studien und weiterführende Informationen zu Smart Glasses, KI-Brillen, Datenschutz und gesellschaftlichen Auswirkungen.
+                </p>
+                
+
+                <a class="reference-link" href="../references/smart-glasses/">
+                    Sammlung öffnen →
+                </a>
+
+            </div>
+
+        </article>
+        
+
+    </div>
+
 </section>
+
+<style>
+.references-container {
+    padding: 20px;
+}
+
+.references-header {
+    margin-bottom: 30px;
+}
+
+.references-intro {
+    max-width: 850px;
+}
+
+.references-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.reference-card {
+    border: 1px solid #d4d4d4;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.reference-card:hover {
+    border-color: #b34700;
+}
+
+ 
+
+.reference-image {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.reference-card:hover .reference-image {
+    transform: scale(1.03);
+}
+
+.reference-content {
+    padding: 18px;
+}
+
+.reference-card h2 {
+    font-size: 1.2rem;
+    margin: 0 0 12px;
+}
+
+.reference-card h2 a {
+    color: #b34700;
+    text-decoration: none;
+}
+
+.reference-card h2 a:hover {
+    color: #ff6600;
+    font-weight: 600;
+}
+
+.reference-description {
+    margin-bottom: 16px;
+}
+
+.reference-link {
+    color: #b34700;
+    text-decoration: none;
+}
+
+.reference-link:hover {
+    color: #ff6600;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .references-container {
+        padding: 12px;
+    }
+
+    .references-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reference-image {
+        height: 160px;
+    }
+}
+</style>
+
 
     </main>
 
     
     <footer>
-    <p>&copy; 2026 athome-it. All rights reserved.</p>
+    <p>&copy; 2027 athome-it. All rights reserved.</p>
 
     <p>
         <a href="https://social.tchncs.de/@athome_it" target="_blank" aria-label="Mastodon">

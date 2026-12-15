@@ -6,7 +6,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>Digitale Vorsorge</title>
+	<title>Digitale Vorsorge</title>
 
     
 
@@ -63,6 +63,10 @@
         
         <li><a href="../../guides/">Guides</a></li>
         
+        <li><a href="../../series/">Serien</a></li>
+        
+        <li><a href="../../references/">Wissen &amp; Quellen</a></li>
+        
         <li><a href="../../weekly/">Weekly</a></li>
         
         <li><a href="../../impressum/">Impressum</a></li>
@@ -77,50 +81,137 @@
     <main class="main-content">
         
 
-<section class="content">
+<section class="series-taxonomy">
 
-    <h1>Digitale Vorsorge</h1>
+  <h1>Digitale Vorsorge</h1>
 
-    
-    
+  <h2>Beiträge dieser Serie</h2>
 
-    
-        
-            
-        
-    
-        
-    
+  <div class="series-article-grid">
 
     
 
-    
-    <div class="series-image">
-        <img src="../../blog/images/serie-digitale-vorsorge.png" alt="Digitale Vorsorge">
-    </div>
-    
+      <article class="series-article-card">
+
+        
+          <a href="//blog/images/wenn-das-smartphone-ausfaellt.png">
+            <img class="series-article-image"
+                 src="../../blog/images/wenn-das-smartphone-ausfaellt.png"
+                 alt="Digitale Vorsorge">
+          </a>
+        
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2026-12-01-smartphone-ausfall/">
+              Wenn das Smartphone ausfällt: Wie abhängig sind wir von unserem digitalen Schlüssel?
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            01.12.2026
+          </p>
+
+        </div>
+
+      </article>
 
     
-    <ul class="taxonomy-list">
+
+      <article class="series-article-card">
+
         
-        <li>
-            <a href="../../blog/2026-12-14-blog-sartphone-verloren-oder-defekt/">Smartphone verloren oder defekt: Wenn plötzlich der digitale Schlüssel fehlt</a>
-        </li>
+          <a href="//blog/images/smartphone-verloren-oder-defekt.png">
+            <img class="series-article-image"
+                 src="../../blog/images/smartphone-verloren-oder-defekt.png"
+                 alt="Digitale Vorsorge">
+          </a>
         
-        <li>
-            <a href="../../blog/2026-12-01-smartphone-ausfall/">Wenn das Smartphone ausfällt: Wie abhängig sind wir von unserem digitalen Schlüssel?</a>
-        </li>
-        
-    </ul>
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2026-12-14-blog-sartphone-verloren-oder-defekt/">
+              Smartphone verloren oder defekt: Wenn plötzlich der digitale Schlüssel fehlt
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            14.12.2026
+          </p>
+
+        </div>
+
+      </article>
+
+    
+
+  </div>
 
 </section>
+
+<style>
+.series-article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.series-article-card {
+  border: 1px solid #d4d4d4;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f8f8f8;
+  display: flex;
+  flex-direction: column;
+}
+
+.series-article-image {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.series-article-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.series-article-content h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.series-article-content h3 a {
+  text-decoration: none;
+}
+
+.series-article-date {
+  margin-top: auto;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .series-article-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 
 
     </main>
 
     
     <footer>
-    <p>&copy; 2026 athome-it. All rights reserved.</p>
+    <p>&copy; 2027 athome-it. All rights reserved.</p>
 
     <p>
         <a href="https://social.tchncs.de/@athome_it" target="_blank" aria-label="Mastodon">

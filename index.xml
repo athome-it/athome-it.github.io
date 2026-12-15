@@ -6,8 +6,15 @@
     <description>Recent content in Willkommen bei athome-it on athome-it</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:16:50 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:32:51 +0100</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Digitale Vorsorge und digitaler Nachlass: Die praktische Checkliste</title>
+      <link>/guides/2026-12-15-checkliste/</link>
+      <pubDate>Tue, 15 Dec 2026 12:32:51 +0100</pubDate>
+      <guid>/guides/2026-12-15-checkliste/</guid>
+      <description>Eine praktische Handlungsmatrix und Checkliste, um digitale Zugänge, persönliche Daten, Geräte und den digitalen Nachlass rechtzeitig zu regeln.</description>
+    </item>
     <item>
       <title>Smartphone verloren oder defekt: So sicherst du deine digitalen Zugänge</title>
       <link>/guides/2026-12-14-sartphone-verloren-oder-defekt/</link>
@@ -28,6 +35,13 @@
       <pubDate>Sun, 13 Dec 2026 08:06:10 +0000</pubDate>
       <guid>/weekly/2026-12-13-kw50-weekly-posts/</guid>
       <description>Social Media Wochenrückblick der KW 50, 2026</description>
+    </item>
+    <item>
+      <title>Digitale Vorsorge und digitaler Nachlass – References</title>
+      <link>/references/digitale-vorsorge/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/references/digitale-vorsorge/</guid>
+      <description>Diese Seite sammelt weiterführende Artikel, Quellen und Informationen rund um digitale Vorsorge und den digitalen Nachlass. Sie bietet einen Überblick über technische, organisatorische und rechtliche Aspekte und ergänzt die Beiträge und Guides auf athome-it.&#xA;Digitale Vorsorge bedeutet, wichtige Daten, Geräte und Zugänge abzusichern und für Situationen vorbereitet zu sein, in denen man selbst nicht handeln kann. Dazu gehört auch die Frage, was mit persönlichen Daten, Konten, Verträgen und digitalen Erinnerungen geschehen soll, wenn man selbst nicht mehr darüber entscheiden kann.</description>
     </item>
     <item>
       <title>Geteilte Beiträge &amp; Empfehlungen der KW 50, 2026</title>
@@ -324,7 +338,7 @@
       <description>Digitale Identität besteht aus weit mehr als Passwörtern. Dieser Artikel zeigt, wie Accounts, Authentifizierung und Sicherheit unseren digitalen Alltag prägen und warum Kontrolle darüber entscheidend ist.</description>
     </item>
     <item>
-      <title>Weiterführende Informationen zu Smart Glasses</title>
+      <title>Weiterführende Informationen zu Smart Glasses – References</title>
       <link>/references/smart-glasses/</link>
       <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
       <guid>/references/smart-glasses/</guid>

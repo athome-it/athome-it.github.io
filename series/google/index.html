@@ -6,7 +6,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>Google</title>
+	<title>Google</title>
 
     
 
@@ -63,6 +63,10 @@
         
         <li><a href="../../guides/">Guides</a></li>
         
+        <li><a href="../../series/">Serien</a></li>
+        
+        <li><a href="../../references/">Wissen &amp; Quellen</a></li>
+        
         <li><a href="../../weekly/">Weekly</a></li>
         
         <li><a href="../../impressum/">Impressum</a></li>
@@ -77,62 +81,193 @@
     <main class="main-content">
         
 
-<section class="content">
+<section class="series-taxonomy">
 
-    <h1>Google</h1>
+  <h1>Google</h1>
 
-    
-    
+  <h2>Beiträge dieser Serie</h2>
 
-    
-        
-            
-        
-    
-        
-    
-        
-    
-        
-    
+  <div class="series-article-grid">
 
     
 
-    
-    <div class="series-image">
-        <img src="../../blog/images/googleaway.png" alt="Google">
-    </div>
-    
+      <article class="series-article-card">
+
+        
+          <a href="//blog/images/googleaway.png">
+            <img class="series-article-image"
+                 src="../../blog/images/googleaway.png"
+                 alt="Google">
+          </a>
+        
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2024-12-02-google-und-manifest-v3-auswirkungen/">
+              Änderung von Manifest V2 auf V3 für Chrome, Gründe und Auswirkungen
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            02.12.2024
+          </p>
+
+        </div>
+
+      </article>
 
     
-    <ul class="taxonomy-list">
+
+      <article class="series-article-card">
+
         
-        <li>
-            <a href="../../blog/2025-10-28-weg-von-google/">Google überall und wie du dich ein Stück davon löst</a>
-        </li>
+          <a href="//blog/images/chrome-noch-zu-empfehlen-small.jpg">
+            <img class="series-article-image"
+                 src="../../blog/images/chrome-noch-zu-empfehlen-small.jpg"
+                 alt="Google">
+          </a>
         
-        <li>
-            <a href="../../blog/2025-09-16-datenschutz-suchmaschienen/">Alternative Suchmaschinen im Vergleich</a>
-        </li>
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2025-01-04-ist-chrome-noch-zu-enpfehlen/">
+              Ist Google Chrome nach der Umstellung auf Manifest V3 noch zu enpfehlen?
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            04.01.2025
+          </p>
+
+        </div>
+
+      </article>
+
+    
+
+      <article class="series-article-card">
+
         
-        <li>
-            <a href="../../blog/2025-01-04-ist-chrome-noch-zu-enpfehlen/">Ist Google Chrome nach der Umstellung auf Manifest V3 noch zu enpfehlen?</a>
-        </li>
+          <a href="//blog/images/suchmaschinen.png">
+            <img class="series-article-image"
+                 src="../../blog/images/suchmaschinen.png"
+                 alt="Google">
+          </a>
         
-        <li>
-            <a href="../../blog/2024-12-02-google-und-manifest-v3-auswirkungen/">Änderung von Manifest V2 auf V3 für Chrome, Gründe und Auswirkungen</a>
-        </li>
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2025-09-16-datenschutz-suchmaschienen/">
+              Alternative Suchmaschinen im Vergleich
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            16.09.2025
+          </p>
+
+        </div>
+
+      </article>
+
+    
+
+      <article class="series-article-card">
+
         
-    </ul>
+          <a href="//blog/images/googleaway.png">
+            <img class="series-article-image"
+                 src="../../blog/images/googleaway.png"
+                 alt="Google">
+          </a>
+        
+
+        <div class="series-article-content">
+
+          <h3>
+            <a href="../../blog/2025-10-28-weg-von-google/">
+              Google überall und wie du dich ein Stück davon löst
+            </a>
+          </h3>
+
+          <p class="series-article-date">
+            28.10.2025
+          </p>
+
+        </div>
+
+      </article>
+
+    
+
+  </div>
 
 </section>
+
+<style>
+.series-article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.series-article-card {
+  border: 1px solid #d4d4d4;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f8f8f8;
+  display: flex;
+  flex-direction: column;
+}
+
+.series-article-image {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.series-article-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.series-article-content h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.series-article-content h3 a {
+  text-decoration: none;
+}
+
+.series-article-date {
+  margin-top: auto;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .series-article-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 
 
     </main>
 
     
     <footer>
-    <p>&copy; 2026 athome-it. All rights reserved.</p>
+    <p>&copy; 2027 athome-it. All rights reserved.</p>
 
     <p>
         <a href="https://social.tchncs.de/@athome_it" target="_blank" aria-label="Mastodon">
