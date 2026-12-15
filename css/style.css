@@ -1081,6 +1081,11 @@ th {
     .home-highlight {
         flex-direction: column;
     }
+
+    .home-highlight a {
+        flex: none;
+        width: 100%;
+    }
 }
 
 .home-intro {
@@ -1092,12 +1097,14 @@ th {
 
 .home-highlight {
     display: flex;
+	flex-wrap: wrap;
     gap: 15px;
     margin-bottom: 30px;
 }
 
 .home-highlight a {
-    flex: 1;
+	flex: 1 1 180px;
+    box-sizing: border-box;
     background: #e6e6e6;
     padding: 15px;
     border-radius: 8px;
