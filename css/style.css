@@ -11,6 +11,12 @@ body.dark-background {
     color: #F5F5DC; /* Beige oder Hellgrau */
 }
 
+/* Verhindert automatische Textvergrößerung durch mobile Browser */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 header {
     margin-bottom: 0;
 }
@@ -1077,7 +1083,26 @@ th {
     border-radius: 6px;
 }
 
-/* Startseiten-Kacheln */
+@@media (max-width: 768px) {
+    .home-highlight {
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    .home-highlight a {
+        flex: none;
+        width: 100%;
+        padding: 9px 12px;
+        line-height: 1.3;
+    }
+
+    .home-highlight a strong {
+        display: inline-block;
+        margin-bottom: 2px;
+    }
+}
+
 .home-intro {
     background: #fff;
     padding: 20px;
@@ -1086,13 +1111,14 @@ th {
 }
 
 .home-highlight {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+	flex-wrap: wrap;
     gap: 15px;
     margin-bottom: 30px;
 }
 
 .home-highlight a {
+	flex: 1 1 180px;
     box-sizing: border-box;
     background: #e6e6e6;
     padding: 15px;
@@ -1103,49 +1129,12 @@ th {
     transition: all 0.2s ease;
 }
 
-/* Die beiden letzten Kacheln werden jeweils doppelt so breit */
-.home-highlight a:nth-child(5),
-.home-highlight a:nth-child(6) {
-    grid-column: span 2;
-}
-
 .home-highlight a:hover {
-    background: #fff3e6;
-    border-color: #ffb366;
+    background: #fff3e6;              /* leicht orange-hell */
+    border-color: #ffb366;            /* dezenter orange Rand */
     transform: translateY(-3px);
     box-shadow: 0 4px 12px rgba(255, 102, 0, 0.15);
     color: #b34700;
-}
-
-/* Tablet: zwei Kacheln pro Reihe */
-@media (max-width: 900px) {
-    .home-highlight {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .home-highlight a:nth-child(5),
-    .home-highlight a:nth-child(6) {
-        grid-column: span 1;
-    }
-}
-
-/* Smartphone: eine kompakte Kachel pro Reihe */
-@media (max-width: 600px) {
-    .home-highlight {
-        grid-template-columns: 1fr;
-        gap: 8px;
-        margin-bottom: 15px;
-    }
-
-    .home-highlight a {
-        padding: 9px 12px;
-        line-height: 1.3;
-    }
-
-    .home-highlight a strong {
-        display: inline-block;
-        margin-bottom: 2px;
-    }
 }
 
 .home-more {

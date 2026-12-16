@@ -6,8 +6,22 @@
     <description>Recent content in Tags on athome-it</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:32:51 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:26:44 +0100</lastBuildDate>
     <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arzt</title>
+      <link>/tags/arzt/</link>
+      <pubDate>Wed, 16 Dec 2026 09:26:44 +0100</pubDate>
+      <guid>/tags/arzt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>KI</title>
+      <link>/tags/ki/</link>
+      <pubDate>Wed, 16 Dec 2026 09:26:44 +0100</pubDate>
+      <guid>/tags/ki/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Digitale Vorsorge</title>
       <link>/tags/digitale-vorsorge/</link>
@@ -160,13 +174,6 @@
       <link>/tags/dsgvo/</link>
       <pubDate>Tue, 27 Oct 2026 09:25:29 +0100</pubDate>
       <guid>/tags/dsgvo/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>KI</title>
-      <link>/tags/ki/</link>
-      <pubDate>Tue, 27 Oct 2026 09:25:29 +0100</pubDate>
-      <guid>/tags/ki/</guid>
       <description></description>
     </item>
     <item>

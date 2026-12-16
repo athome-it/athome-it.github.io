@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Arzt on athome-it</title>
+    <link>/tags/arzt/</link>
+    <description>Recent content in Arzt on athome-it</description>
+    <generator>Hugo</generator>
+    <language>de</language>
+    <lastBuildDate>Wed, 16 Dec 2026 09:26:44 +0100</lastBuildDate>
+    <atom:link href="/tags/arzt/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KI in der Arztpraxis: „Der Patient hat keine Chance mehr, Nein zu sagen“</title>
+      <link>/news/2026-12-16-ki-in-der-arztpraxis/</link>
+      <pubDate>Wed, 16 Dec 2026 09:26:44 +0100</pubDate>
+      <guid>/news/2026-12-16-ki-in-der-arztpraxis/</guid>
+      <description>Hausärzte berichten, dass kein Patient die KI-Mitschrift im Sprechzimmer ablehnt. Jana Hassel von der BAG SELBSTHILFE hält dagegen: Viele trauten sich nicht.</description>
+    </item>
+  </channel>
+</rss>

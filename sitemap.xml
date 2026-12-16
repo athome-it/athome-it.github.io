@@ -2,8 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/tags/arzt/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
     <loc>/categories/</loc>
-    <lastmod>2026-12-15T12:32:51+01:00</lastmod>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/tags/ki/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/news/2026-12-16-ki-in-der-arztpraxis/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/categories/news/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/news/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
+  </url><url>
+    <loc>/</loc>
+    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
   </url><url>
     <loc>/categories/datenschutz/</loc>
     <lastmod>2026-12-15T12:32:51+01:00</lastmod>
@@ -21,12 +42,6 @@
     <lastmod>2026-12-15T12:32:51+01:00</lastmod>
   </url><url>
     <loc>/categories/sicherheit/</loc>
-    <lastmod>2026-12-15T12:32:51+01:00</lastmod>
-  </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2026-12-15T12:32:51+01:00</lastmod>
-  </url><url>
-    <loc>/</loc>
     <lastmod>2026-12-15T12:32:51+01:00</lastmod>
   </url><url>
     <loc>/tags/datensicherung/</loc>
@@ -107,12 +122,6 @@
     <loc>/tags/news/</loc>
     <lastmod>2026-12-02T09:29:06+01:00</lastmod>
   </url><url>
-    <loc>/categories/news/</loc>
-    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
-  </url><url>
-    <loc>/news/</loc>
-    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
-  </url><url>
     <loc>/blog/2026-12-01-smartphone-ausfall/</loc>
     <lastmod>2026-12-01T09:25:30+01:00</lastmod>
   </url><url>
@@ -180,9 +189,6 @@
     <lastmod>2026-10-27T09:25:29+01:00</lastmod>
   </url><url>
     <loc>/tags/dsgvo/</loc>
-    <lastmod>2026-10-27T09:25:29+01:00</lastmod>
-  </url><url>
-    <loc>/tags/ki/</loc>
     <lastmod>2026-10-27T09:25:29+01:00</lastmod>
   </url><url>
     <loc>/tags/privatsph%C3%A4re/</loc>
