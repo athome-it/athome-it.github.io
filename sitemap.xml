@@ -2,28 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/tags/arzt/</loc>
-    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
-  </url><url>
     <loc>/categories/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/tags/digitaler-f%C3%BChrerschein/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/news/2026-12-17-digitaler-fuehrerschein/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/tags/news/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/categories/news/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/news/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/</loc>
+    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
+  </url><url>
+    <loc>/tags/arzt/</loc>
     <lastmod>2026-12-16T09:26:44+01:00</lastmod>
   </url><url>
     <loc>/tags/ki/</loc>
     <lastmod>2026-12-16T09:26:44+01:00</lastmod>
   </url><url>
     <loc>/news/2026-12-16-ki-in-der-arztpraxis/</loc>
-    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
-  </url><url>
-    <loc>/categories/news/</loc>
-    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
-  </url><url>
-    <loc>/news/</loc>
-    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
-  </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2026-12-16T09:26:44+01:00</lastmod>
-  </url><url>
-    <loc>/</loc>
     <lastmod>2026-12-16T09:26:44+01:00</lastmod>
   </url><url>
     <loc>/categories/datenschutz/</loc>
@@ -117,9 +126,6 @@
     <lastmod>2026-12-02T09:29:06+01:00</lastmod>
   </url><url>
     <loc>/news/2026-12-02-epa-erstaunen-ueber-eintraege/</loc>
-    <lastmod>2026-12-02T09:29:06+01:00</lastmod>
-  </url><url>
-    <loc>/tags/news/</loc>
     <lastmod>2026-12-02T09:29:06+01:00</lastmod>
   </url><url>
     <loc>/blog/2026-12-01-smartphone-ausfall/</loc>
