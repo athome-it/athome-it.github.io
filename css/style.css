@@ -1385,3 +1385,203 @@ th {
     margin-top: -0.3em;
     margin-bottom: 0.8em;
 }
+
+
+/* =====================================
+   Startseite: Neu auf athome-it
+===================================== */
+
+.home-latest ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-latest li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.home-latest li:last-child {
+    border-bottom: none;
+}
+
+.home-latest-type {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: #b34700;
+    margin-bottom: 4px;
+}
+
+.home-latest li a {
+    display: block;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.home-latest .date {
+    font-size: 12px;
+    color: #777;
+    margin-top: 3px;
+}
+
+.home-latest-all {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   Startseite: Themen im Fokus
+===================================== */
+
+.home-focus {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f8f8f8;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+}
+
+.home-focus h2 {
+    margin-top: 0;
+    color: #b34700;
+}
+
+.home-focus-intro {
+    margin-bottom: 20px;
+}
+
+.home-focus-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.home-focus-card {
+    flex: 1 1 180px;
+    box-sizing: border-box;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #d4d4d4;
+    border-left: 4px solid #999;
+    border-radius: 5px;
+}
+
+.home-focus-card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: #b34700;
+}
+
+.home-focus-card p {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+.home-focus-link {
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   Sidebar: Neu auf athome-it
+===================================== */
+
+.home-latest ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-latest li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.home-latest li:last-child {
+    border-bottom: none;
+}
+
+.home-latest-type {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: #b34700;
+    margin-bottom: 4px;
+}
+
+.home-latest li a {
+    display: block;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.home-latest .date {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    margin-top: 3px;
+}
+
+.home-latest-all {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* Neu auf athome-it */
+
+.home-latest ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-latest li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.home-latest li:last-child {
+    border-bottom: none;
+}
+
+.home-latest-type {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    color: #b34700;
+    margin-bottom: 2px;
+}
+
+.home-latest li a {
+    display: block;
+    line-height: 1.4;
+}
+
+.home-latest .date {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    margin-top: 2px;
+}
+
+.home-intro h2 {
+    color: #b34700;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.home-intro {
+    margin-bottom: 5px;
+}
