@@ -6,8 +6,36 @@
     <description>Recent content in Tags on athome-it</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:56:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:03:59 +0100</lastBuildDate>
     <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bluesky</title>
+      <link>/tags/bluesky/</link>
+      <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
+      <guid>/tags/bluesky/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mastodon</title>
+      <link>/tags/mastodon/</link>
+      <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
+      <guid>/tags/mastodon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>News</title>
+      <link>/tags/news/</link>
+      <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
+      <guid>/tags/news/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Geteilte Beiträge Und Empfehlungen</title>
+      <link>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Social Media Wochenrückblick</title>
       <link>/tags/social-media-wochenr%C3%BCckblick/</link>
@@ -16,24 +44,10 @@
       <description></description>
     </item>
     <item>
-      <title>Geteilte Beiträge Und Empfehlungen</title>
-      <link>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Digitaler Führerschein</title>
       <link>/tags/digitaler-f%C3%BChrerschein/</link>
       <pubDate>Thu, 17 Dec 2026 10:50:49 +0100</pubDate>
       <guid>/tags/digitaler-f%C3%BChrerschein/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>News</title>
-      <link>/tags/news/</link>
-      <pubDate>Thu, 17 Dec 2026 10:50:49 +0100</pubDate>
-      <guid>/tags/news/</guid>
       <description></description>
     </item>
     <item>
@@ -153,20 +167,6 @@
       <link>/tags/d-you/</link>
       <pubDate>Thu, 05 Nov 2026 07:57:35 +0100</pubDate>
       <guid>/tags/d-you/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Bluesky</title>
-      <link>/tags/bluesky/</link>
-      <pubDate>Mon, 02 Nov 2026 11:11:39 +0100</pubDate>
-      <guid>/tags/bluesky/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Mastodon</title>
-      <link>/tags/mastodon/</link>
-      <pubDate>Mon, 02 Nov 2026 11:11:39 +0100</pubDate>
-      <guid>/tags/mastodon/</guid>
       <description></description>
     </item>
     <item>

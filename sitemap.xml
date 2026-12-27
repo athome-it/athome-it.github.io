@@ -2,8 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/tags/bluesky/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
     <loc>/categories/</loc>
-    <lastmod>2026-12-20T07:56:34+00:00</lastmod>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/tags/mastodon/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/tags/news/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/categories/news/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/news/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/news/2026-12-27-verkaufsverbot-meta-brillen/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/</loc>
+    <lastmod>2026-12-27T09:03:59+01:00</lastmod>
+  </url><url>
+    <loc>/weekly/2026-12-27-kw52-weekly-shared-mastodon-posts/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/weekly/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/tags/social-media-wochenr%C3%BCckblick/</loc>
     <lastmod>2026-12-20T07:56:34+00:00</lastmod>
@@ -14,37 +50,13 @@
     <loc>/categories/social-media-posts/</loc>
     <lastmod>2026-12-20T07:56:34+00:00</lastmod>
   </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2026-12-20T07:56:34+00:00</lastmod>
-  </url><url>
-    <loc>/</loc>
-    <lastmod>2026-12-20T07:56:34+00:00</lastmod>
-  </url><url>
-    <loc>/weekly/</loc>
-    <lastmod>2026-12-20T07:56:34+00:00</lastmod>
-  </url><url>
     <loc>/weekly/2026-12-20-kw51-weekly-shared-mastodon-posts/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/tags/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/categories/geteilte-beitr%C3%A4ge-und-empfehlungen/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>/tags/digitaler-f%C3%BChrerschein/</loc>
     <lastmod>2026-12-17T10:50:49+01:00</lastmod>
   </url><url>
     <loc>/news/2026-12-17-digitaler-fuehrerschein/</loc>
-    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
-  </url><url>
-    <loc>/tags/news/</loc>
-    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
-  </url><url>
-    <loc>/categories/news/</loc>
-    <lastmod>2026-12-17T10:50:49+01:00</lastmod>
-  </url><url>
-    <loc>/news/</loc>
     <lastmod>2026-12-17T10:50:49+01:00</lastmod>
   </url><url>
     <loc>/tags/arzt/</loc>
@@ -184,12 +196,6 @@
   </url><url>
     <loc>/news/2026-11-05-d-you-erklaert/</loc>
     <lastmod>2026-11-05T07:57:35+01:00</lastmod>
-  </url><url>
-    <loc>/tags/bluesky/</loc>
-    <lastmod>2026-11-02T11:11:39+01:00</lastmod>
-  </url><url>
-    <loc>/tags/mastodon/</loc>
-    <lastmod>2026-11-02T11:11:39+01:00</lastmod>
   </url><url>
     <loc>/news/2026-11-02-audiointelligence/</loc>
     <lastmod>2026-11-02T11:11:39+01:00</lastmod>
