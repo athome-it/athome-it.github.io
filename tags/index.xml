@@ -9,17 +9,10 @@
     <lastBuildDate>Sun, 27 Dec 2026 09:03:59 +0100</lastBuildDate>
     <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Bluesky</title>
-      <link>/tags/bluesky/</link>
+      <title>Meta-Brillen,</title>
+      <link>/tags/meta-brillen/</link>
       <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
-      <guid>/tags/bluesky/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Mastodon</title>
-      <link>/tags/mastodon/</link>
-      <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
-      <guid>/tags/mastodon/</guid>
+      <guid>/tags/meta-brillen/</guid>
       <description></description>
     </item>
     <item>
@@ -27,6 +20,13 @@
       <link>/tags/news/</link>
       <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
       <guid>/tags/news/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Smart Glasses</title>
+      <link>/tags/smart-glasses/</link>
+      <pubDate>Sun, 27 Dec 2026 09:03:59 +0100</pubDate>
+      <guid>/tags/smart-glasses/</guid>
       <description></description>
     </item>
     <item>
@@ -170,6 +170,20 @@
       <description></description>
     </item>
     <item>
+      <title>Bluesky</title>
+      <link>/tags/bluesky/</link>
+      <pubDate>Mon, 02 Nov 2026 11:11:39 +0100</pubDate>
+      <guid>/tags/bluesky/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mastodon</title>
+      <link>/tags/mastodon/</link>
+      <pubDate>Mon, 02 Nov 2026 11:11:39 +0100</pubDate>
+      <guid>/tags/mastodon/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>AI-Act</title>
       <link>/tags/ai-act/</link>
       <pubDate>Tue, 27 Oct 2026 09:25:29 +0100</pubDate>
@@ -188,13 +202,6 @@
       <link>/tags/privatsph%C3%A4re/</link>
       <pubDate>Tue, 27 Oct 2026 09:25:29 +0100</pubDate>
       <guid>/tags/privatsph%C3%A4re/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Smart Glasses</title>
-      <link>/tags/smart-glasses/</link>
-      <pubDate>Tue, 27 Oct 2026 09:25:29 +0100</pubDate>
-      <guid>/tags/smart-glasses/</guid>
       <description></description>
     </item>
     <item>
